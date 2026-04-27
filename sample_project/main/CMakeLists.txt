@@ -4,8 +4,8 @@ file(GLOB_RECURSE srcs "*.c")
 
 idf_component_register(SRCS ${srcs}
                        INCLUDE_DIRS "."
-                       # 把我们用到的官方系统大组件，和自己的 BSP 全都挂载上
-                       REQUIRES BSP nvs_flash esp_wifi esp_event esp_http_server json)
+                       REQUIRES BSP nvs_flash esp_wifi esp_event esp_http_server json
+                                fatfs sdmmc esp_driver_spi)
 
 # # 1. 规定最低版本
 # cmake_minimum_required(VERSION 3.16)

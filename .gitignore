@@ -1,0 +1,11 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig.old
+*.pyc
+__pycache__/
+.idea/
+.vscode/
+*.log
+# IDF managed components cache
+managed_components/
+dependencies.lock
